@@ -1,5 +1,33 @@
 [
   {
+    "chave": "link:https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano",
+    "slug": "copom-decide-nesta-quarta-se-mantem-a-selic-em-13-75-na-ultima-reuniao-do-ano",
+    "titulo": "Copom decide nesta quarta se mantém a Selic em 13,75%, na última reunião do ano",
+    "resumo": "O Comitê de Política Monetária se reúne na quarta-feira, 9 de dezembro, para fixar a taxa básica dos próximos 45 dias; o mercado aposta em manutenção.",
+    "texto": "Itaú BBA e Suno Research projetam a taxa parada em 13,75% ao ano, por decisão unânime. O ambiente externo segue desfavorável e a atividade econômica perdeu força desde o encontro anterior. Nenhuma das duas casas espera mudança relevante no comunicado nem no balanço de riscos.\n\nVale esperar o resultado de quarta antes de fechar capital de giro ou renegociar dívidas: a taxa básica definida agora vale pelos 45 dias seguintes. No mesmo dia, o Federal Reserve decide nos Estados Unidos, com previsão de alta para a faixa de 4% a 4,25%.",
+    "fonte": "CNN Brasil",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/com-cenario-adverso-brasil-e-eua-tem-ultimas-decisoes-sobre-juros-do-ano/",
+    "publicado_em": "07/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "financeiro",
+    "editoria": "Financeiro",
+    "adicionado_em": "2026-12-07T10:30:04"
+  },
+  {
+    "chave": "link:https://olhardigital.com.br/2026/12/07/seguranca/apos-ataque-hacker-lg-retoma-parte-da-producao-global-de-baterias",
+    "slug": "ataque-cibernetico-para-15-fabricas-da-lg-sete-ja-voltaram-a-produzir",
+    "titulo": "Ataque cibernético para 15 fábricas da LG; sete já voltaram a produzir",
+    "resumo": "A LG Energy Solution tirou os sistemas do ar após detectar invasão no domingo e parou suas 15 fábricas; sete retomaram a produção nesta segunda.",
+    "texto": "A invasão foi detectada na madrugada de domingo e atingiu sistemas em nuvem operados pela LG CNS, área de tecnologia do grupo. A empresa desligou as plataformas por precaução, suspendeu o acesso dos funcionários e avisou os órgãos reguladores. Oito unidades seguem em verificação e voltam de forma gradual.\n\nNão há vazamento de dados confirmado, segundo a empresa. As fábricas paradas respondiam por quase um terço da receita de 23,6 trilhões de won do ano passado. Para empresas e escritórios, vale observar o roteiro adotado: isolar os sistemas na suspeita e liberar o retorno por etapas, após inspeção.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/07/seguranca/apos-ataque-hacker-lg-retoma-parte-da-producao-global-de-baterias/",
+    "publicado_em": "07/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "automacao",
+    "editoria": "Tecnologia",
+    "adicionado_em": "2026-12-07T10:30:04"
+  },
+  {
     "chave": "link:https://www.ibracon.com.br/portal-do-conhecimento/conteudos/ibracon-encaminha-contribuicoes-a-cvm-sobre-normas-contabeis-aplicaveis-aos-fundos-de-investimento",
     "slug": "ibracon-pede-transicao-e-estudo-de-impactos-na-contabilidade-dos-fundos",
     "titulo": "Ibracon pede transição e estudo de impactos na contabilidade dos fundos",
@@ -28,6 +56,34 @@
     "adicionado_em": "2026-12-07T08:00:04"
   },
   {
+    "chave": "link:https://olhardigital.com.br/2026/12/05/seguranca/google-e-mozilla-vao-trocar-escudo-que-protege-senhas-na-internet",
+    "slug": "chrome-vai-avisar-em-tela-cheia-sites-com-certificado-antigo-a-partir-de-marco",
+    "titulo": "Chrome vai avisar em tela cheia sites com certificado antigo a partir de março",
+    "resumo": "Google e Mozilla vão abandonar o padrão de criptografia P-256, e o Chrome passará a exibir aviso em tela cheia nos sites que não trocarem o certificado.",
+    "texto": "A decisão veio depois de alerta da NSA sobre avanços de IA que enfraquecem as travas atuais da internet. O prazo do Chrome é 15 de março de 2027: sites que seguirem no P-256 ficarão atrás de uma tela de alerta. O Firefox também vai eliminar o padrão, sem data definida, e priorizar o P-384.\n\nQuem acessa a internet não precisa mexer em nada, porque a atualização é automática. A ação é de quem administra site e servidor: pedir o certificado substituto antes de março de 2027 e avaliar o método híbrido ML-KEM, recomendado pelo Google.",
+    "fonte": "Olhar Digital",
+    "link": "https://olhardigital.com.br/2026/12/05/seguranca/google-e-mozilla-vao-trocar-escudo-que-protege-senhas-na-internet/",
+    "publicado_em": "05/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "automacao",
+    "editoria": "Tecnologia",
+    "adicionado_em": "2026-12-07T10:30:04"
+  },
+  {
+    "chave": "link:https://conjur.com.br/2026-dez-05/stj-afasta-crime-tributario-em-amortizacao-de-agio-interno-glosada-pelo-fisco",
+    "slug": "stj-afasta-crime-tributario-em-amortizacao-de-agio-interno-glosada-pelo-fisco",
+    "titulo": "STJ afasta crime tributário em amortização de ágio interno glosada pelo Fisco",
+    "resumo": "A 5ª Turma do STJ absolveu, por 4 a 1, empresário condenado por crime fiscal depois de a Receita glosar a amortização de ágio interno no lucro real.",
+    "texto": "No HC 1.045.629, prevaleceu o voto do ministro Reynaldo Soares da Fonseca: a glosa da despesa é efeito tributário e não prova, por si, a intenção de enganar o Fisco. O contribuinte declarou a operação, e a lei da época não vedava o ágio entre partes dependentes.\n\nA autuação cobrava IRPJ e CSLL dos anos de 2007 e 2008, com multa qualificada. Vale lembrar que a Lei 12.973/2014 passou a proibir o ágio interno. Em autuações antigas, convém separar a discussão fiscal da esfera penal e documentar bem a operação.",
+    "fonte": "Conjur",
+    "link": "https://conjur.com.br/2026-dez-05/stj-afasta-crime-tributario-em-amortizacao-de-agio-interno-glosada-pelo-fisco/",
+    "publicado_em": "05/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "tributario",
+    "editoria": "Tributário",
+    "adicionado_em": "2026-12-07T10:30:03"
+  },
+  {
     "chave": "link:https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto",
     "slug": "guia-de-custos-do-setor-publico-avanca-nos-estados-e-nos-tribunais-de-contas",
     "titulo": "Guia de Custos do setor público avança nos estados e nos tribunais de contas",
@@ -40,6 +96,48 @@
     "caderno": "contabil",
     "editoria": "Contábil",
     "adicionado_em": "2026-12-07T08:00:04"
+  },
+  {
+    "chave": "link:https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-decreta-liquidacao-extrajudicial-de-duas-entidades-do-bmp",
+    "slug": "bc-liquida-duas-instituicoes-de-credito-do-grupo-bmp-por-violacoes-graves",
+    "titulo": "BC liquida duas instituições de crédito do grupo BMP por violações graves",
+    "resumo": "O Banco Central decretou em 4 de dezembro a liquidação extrajudicial de duas sociedades de crédito do BMP, por violações graves e reiteradas das normas do sistema financeiro.",
+    "texto": "São a Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte e a Sociedade de Crédito Direto, as duas com sede em São Paulo. Juntas representam cerca de 0,012% do sistema financeiro. Pela nota do BC, não captavam recursos cobertos pelo Fundo Garantidor de Créditos.\n\nQuem tem operação de crédito com as duas precisa acompanhar os comunicados do Banco Central nos próximos dias. Os bens dos controladores e dos ex-administradores ficaram indisponíveis em 4 de dezembro, e a autarquia diz que segue apurando responsabilidades, o que pode gerar sanções administrativas.",
+    "fonte": "CNN Brasil",
+    "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-decreta-liquidacao-extrajudicial-de-duas-entidades-do-bmp/",
+    "publicado_em": "04/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "financeiro",
+    "editoria": "Financeiro",
+    "adicionado_em": "2026-12-07T10:30:04"
+  },
+  {
+    "chave": "link:https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+    "slug": "senado-vota-nesta-terca-a-aliquota-de-referencia-da-cbs-para-2027-de-11-3",
+    "titulo": "Senado vota nesta terça a alíquota de referência da CBS para 2027, de 11,3%",
+    "resumo": "A Comissão de Assuntos Econômicos analisa na terça-feira, 8, o cálculo do TCU que apurou a alíquota de referência da CBS em 11,3% para 2027.",
+    "texto": "O número vem do Acórdão 2.933/2026 do TCU, que chegou a 11,3468% e arredondou para 11,3%. O redutor das compras governamentais ficou em 44,16%. Quem fixa a alíquota é o Senado, por resolução, com relatoria do senador Eduardo Braga.\n\nO prazo para a resolução vai até 15 de dezembro. A diretoria deve acompanhar o resultado, porque o percentual entra nas simulações de carga e nas propostas de consultoria para clientes a partir de janeiro de 2027.",
+    "fonte": "Senado",
+    "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+    "publicado_em": "04/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "diretoria",
+    "editoria": "Economia e negócios",
+    "adicionado_em": "2026-12-07T10:30:03"
+  },
+  {
+    "chave": "link:https://www.contabeis.com.br/noticias/81499/pgfn-vai-retirar-145-mil-cobrancas-fiscais-da-justica-estadual",
+    "slug": "pgfn-vai-tirar-145-mil-execucoes-fiscais-da-justica-estadual",
+    "titulo": "PGFN vai tirar 145 mil execuções fiscais da Justiça Estadual",
+    "resumo": "A Procuradoria-Geral da Fazenda Nacional anunciou a retirada de cerca de 145 mil execuções fiscais da Justiça Estadual, que somam aproximadamente R$ 135 bilhões.",
+    "texto": "A dívida não é extinta. A cobrança sai do processo judicial e passa para protesto em cartório, negativação e negociação. São processos parados há pelo menos 12 anos. Ficam na Justiça apenas os casos com garantia viável ou depósito judicial.\n\nA portaria estava prevista para sair no Diário Oficial na mesma semana. Clientes com execução antiga podem ser protestados ou negativados sem aviso judicial. Vale levantar os débitos inscritos em dívida ativa e avaliar transação ou parcelamento antes da cobrança extrajudicial.",
+    "fonte": "Contábeis",
+    "link": "https://www.contabeis.com.br/noticias/81499/pgfn-vai-retirar-145-mil-cobrancas-fiscais-da-justica-estadual/",
+    "publicado_em": "04/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "tributario",
+    "editoria": "Tributário",
+    "adicionado_em": "2026-12-07T10:30:03"
   },
   {
     "chave": "link:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
@@ -96,6 +194,34 @@
     "caderno": "contabil",
     "editoria": "Contábil",
     "adicionado_em": "2026-12-04T08:00:03"
+  },
+  {
+    "chave": "link:https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "slug": "uniao-garante-linha-de-r-3-bilhoes-de-capital-de-giro-para-as-companhias-aereas",
+    "titulo": "União garante linha de R$ 3 bilhões de capital de giro para as companhias aéreas",
+    "resumo": "Medida provisória assinada em 3 de dezembro cria linha de até R$ 3 bilhões para capital de giro das aéreas, operada pelo Banco do Brasil com garantia da União.",
+    "texto": "A linha sai pelo Banco do Brasil, com garantia da União, e atende companhias pressionadas pelo preço do querosene. A concessão tem critérios: declarar que não há impedimento para contratar, mostrar o impacto da alta dos combustíveis e comprovar que o fluxo de caixa cabe nas obrigações.\n\nSegundo a Abear, o combustível saiu de 30% para 46% dos custos das aéreas, o que pressiona as passagens. Vale rever o orçamento de viagens de 2027 e acompanhar o andamento da medida provisória no Congresso.",
+    "fonte": "Agência Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "publicado_em": "03/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "financeiro",
+    "editoria": "Financeiro",
+    "adicionado_em": "2026-12-07T10:30:04"
+  },
+  {
+    "chave": "link:https://www.contabeis.com.br/noticias/81418/comissao-aprova-projeto-para-extinguir-adicional-da-csll",
+    "slug": "comissao-da-camara-aprova-projeto-que-extingue-o-adicional-da-csll",
+    "titulo": "Comissão da Câmara aprova projeto que extingue o adicional da CSLL",
+    "resumo": "A Comissão de Desenvolvimento Econômico aprovou o PL 1.666/2025, que revoga a Lei 15.079/2024 e acaba com o adicional da CSLL da tributação mínima global.",
+    "texto": "O adicional garante carga efetiva de 15% em grupos multinacionais com receita consolidada de 750 milhões de euros ou mais. O projeto também prorroga até 2030 a consolidação de resultados de controladas no exterior e o crédito presumido de até 9%, hoje válidos até 2029.\n\nA cobrança continua valendo. O texto aguarda relator na Comissão de Finanças e Tributação e depois vai à CCJ, em tramitação conclusiva. Clientes com controladas no exterior devem seguir apurando o adicional e acompanhar a votação antes do fechamento de 2026.",
+    "fonte": "Contábeis",
+    "link": "https://www.contabeis.com.br/noticias/81418/comissao-aprova-projeto-para-extinguir-adicional-da-csll/",
+    "publicado_em": "03/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "tributario",
+    "editoria": "Tributário",
+    "adicionado_em": "2026-12-07T10:30:03"
   },
   {
     "chave": "link:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao",
@@ -350,6 +476,20 @@
     "adicionado_em": "2026-12-03T08:00:03"
   },
   {
+    "chave": "link:https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda",
+    "slug": "pib-recua-0-4-no-terceiro-trimestre-primeira-queda-desde-2021",
+    "titulo": "PIB recua 0,4% no terceiro trimestre, primeira queda desde 2021",
+    "resumo": "O IBGE informou em 2 de dezembro que a economia caiu 0,4% frente ao trimestre anterior, com recuo do consumo das famílias e do investimento.",
+    "texto": "Os serviços caíram 0,4%, com comércio em baixa de 1,3% e informação e comunicação, de 2,3%. A agropecuária subiu 0,6% e a indústria, 1,0%. O investimento recuou 0,7% e o consumo das famílias, 0,1%.\n\nNa comparação com um ano antes houve alta de 1,1%, e o acumulado até setembro ficou em 1,9%. A taxa de investimento caiu para 16,8% do PIB. Vale rever as projeções de faturamento dos clientes de comércio e serviços para 2027.",
+    "fonte": "ISTOÉ Dinheiro",
+    "link": "https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda",
+    "publicado_em": "02/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "diretoria",
+    "editoria": "Economia e negócios",
+    "adicionado_em": "2026-12-07T10:30:03"
+  },
+  {
     "chave": "link:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
     "slug": "programa-de-conformidade-protege-contribuinte-de-boa-fe-no-ibs-e-na-cbs-em-2027",
     "titulo": "Programa de conformidade protege contribuinte de boa-fé no IBS e na CBS em 2027",
@@ -572,6 +712,34 @@
     "caderno": "automacao",
     "editoria": "Tecnologia",
     "adicionado_em": "2026-12-02T08:00:03"
+  },
+  {
+    "chave": "link:https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+    "slug": "receita-libera-cnpj-de-produtor-rural-pessoa-fisica-em-todos-os-estados",
+    "titulo": "Receita libera CNPJ de produtor rural pessoa física em todos os estados",
+    "resumo": "A Receita Federal estendeu a inscrição do Produtor Rural Pessoa Física no CNPJ a todos os estados e lançou a primeira versão do cadastro de PFAE.",
+    "texto": "Antes o pedido valia só em São Paulo e Alagoas. O produtor rural continua na natureza jurídica 412-0, e as pessoas físicas contribuintes da CBS e do IBS entram na 413-8. A inscrição é apenas cadastral e fiscal: não transforma a pessoa física em empresa nem exige registro em Junta Comercial.\n\nO pedido sai pelo portal Serviços da Receita Federal, com login gov.br. A baixa cadastral do PFAE ainda não existe nesta versão e está prevista para março de 2027. Vale mapear os clientes pessoa física que vão precisar do cadastro.",
+    "fonte": "Receita Federal",
+    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+    "publicado_em": "01/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "legalizacao",
+    "editoria": "Empresas",
+    "adicionado_em": "2026-12-07T10:30:04"
+  },
+  {
+    "chave": "link:https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo",
+    "slug": "fenacon-2027-pede-cautela-do-escritorio-contabil-com-pressao-sobre-honorarios",
+    "titulo": "Fenacon: 2027 pede cautela do escritório contábil, com pressão sobre honorários",
+    "resumo": "Artigo publicado pela Fenacon aponta juros altos, reforma tributária e automação como o cenário que vai testar margens e carteiras dos escritórios em 2027.",
+    "texto": "O texto, assinado pelo empresário contábil João Aleixo Pereira, projeta inadimplência maior, pedidos de renegociação de honorários e perda de clientes. Ao mesmo tempo, trata a reforma tributária como porta de entrada para serviços consultivos.\n\nEntre as frentes citadas estão planejamento tributário, assessoria da reforma, gestão de capital de giro e BPO. A recomendação à diretoria é revisar a rentabilidade contrato por contrato, os custos fixos, as reservas de caixa e o plano de capacitação da equipe.",
+    "fonte": "Fenacon",
+    "link": "https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo/",
+    "publicado_em": "01/12/2026",
+    "edicao": "07/12/2026",
+    "caderno": "diretoria",
+    "editoria": "Economia e negócios",
+    "adicionado_em": "2026-12-07T10:30:03"
   },
   {
     "chave": "link:https://www.oam.adv.br/2026/12/pgfn-pode-abrir-novos-editais-de-transacao",
